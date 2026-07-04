@@ -31,7 +31,7 @@ html {
     flex-direction: row;
 }
 
-.gap-4 {
+.gap-30 {
     gap: 30px;
 }
 
@@ -43,21 +43,29 @@ html {
     align-items: center;
 }
 
-.mt-5 {
+.mt-50px {
     margin-top: 50px;
+}
+
+.py-50px {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    ;
 }
 
 .mb-2 {
     margin-bottom: 25px;
 }
 
-.headercontentwidth {
-    max-width: 700px;
-    width: 100%;
-    margin: 0 auto;
+h1.fs-1 {
+    font-size: 1.5rem;
 }
 
-.fs-1 {
+h2.fs-1 {
+    font-size: 1.5rem;
+}
+
+h3.fs-1 {
     font-size: 1.5rem;
 }
 
@@ -102,24 +110,158 @@ html {
 }
 
 
+.mt-5 {
+    margin-top: 5%;
+}
+
+.container1200 {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.grid-scywf {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.scywf-icons {
+    width: 36px;
+}
+
+.justify-content-around {
+    justify-content: space-around;
+}
+
+.sub_Conttxt {
+    line-height: 26px;
+}
 
 @media screen and (max-width:768px) {
+    .topBg {
+        background-image: url('../images/bg-header-mobile.png');
+        background-size: 100% 100%;
+        height: 70vh;
+    }
+
     .flex-column-mob {
         flex-direction: column;
     }
+
     .px-15 {
         padding: 0 15px;
     }
+
+    .grid-scywf {
+        margin-top: 72px;
+    }
+
+    .gap-25 {
+        gap: 50px;
+    }
+
+    .gap-24 {
+        gap: 25px;
+    }
+
+    .btn {
+        width: 280px;
+        padding: 7% 1%;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    .txt-sm-center {
+        text-align: center;
+    }
 }
 
-@media screen and (min-width:769px) and (max-width:1024px) {}
+@media screen and (min-width:769px) and (max-width:1024px) {
 
-@media screen and (min-width:769px) {
-    .fs-1 {
+    h1.fs-1 {
+        font-size: 2.45rem;
+    }
+
+    h2.fs-1 {
+        font-size: 2.45rem;
+    }
+
+    h2.fs-1 {
+        font-size: 2.45rem;
+    }
+
+    p.fs-2 {
+        font-size: 1.09rem;
+    }
+
+    .headercontentwidth {
+        max-width: 700px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sectiontrackingContainer {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .txt-sm-center {
+        text-align: center;
+    }
+}
+
+
+@media screen and (min-width:1024px) {
+    h1.fs-1 {
+        font-size: 2.45rem;
+    }
+
+    h2.fs-1 {
+        font-size: 2.45rem;
+    }
+
+    h2.fs-1 {
         font-size: 2.45rem;
     }
 
     .fs-2 {
-        font-size: 1.09rem;
+        font-size: 1.07rem;
+    }
+
+    .computerimg {
+        position: relative;
+        left: -2.9rem;
+    }
+
+    .sectiontrackingContainer {
+        max-width: 1200px;
+        gap: 4rem;
+    }
+
+    .grid-scywf {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    .headercontentwidth {
+        max-width: 700px;
+        width: 100%;
+        margin: 0 auto;
+    }
+}
+
+
+@media screen and (min-width:1025px) and (max-width:1300px) {
+    .sectiontrackingContainer {
+        max-width: 1000px;
+        gap: 1.5rem;
     }
 }
