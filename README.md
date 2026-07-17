@@ -3,9 +3,6 @@
 # Clipboard landing page
 
 
-## Welcome!
-
-
 Thanks for checking out this front-end coding challenge.To do this challenge, you need a basic understanding of HTML and CSS
 
 
@@ -26,7 +23,7 @@ Thanks for checking out this front-end coding challenge.To do this challenge, yo
 # Overview
 
 
-### The challenge
+## The challenge
 
 
 - View the optimal layout for the site depending on their device's screen size
@@ -36,29 +33,43 @@ Thanks for checking out this front-end coding challenge.To do this challenge, yo
 ![Design preview for the Clipboard landing page coding challenge](./design/designdesk.png)
 
 
-### Links
+## Links
 
 
-### Live site [Click here](https://clipboardlandingrathul.netlify.app/)
+## Live site [Click here](https://clipboardlandingrathul.netlify.app/)
 
 
 # My process
 
 
-### Built with
+## Built with
 
 
 - Semantic HTML5 markup
 - CSS custom properties
 - Flexbox
 - CSS Grid
+- Responsive Design
+- CSS Media Queries
 - Mobile-first workflow
 
+## Development process
 
-### What I learned
+- Started by creating the HTML structure.
+- Built the desktop layout using Flexbox.
+- Added responsive breakpoints for tablet and mobile devices.
+- Implemented hover effects for interactive elements.
+- Tested the layout across different screen sizes.
 
 
-Use this section to recap over some of your major learnings while working through this project. Writing these out and providing code samples of areas you want to highlight is a great way to reinforce your own knowledge.
+## What I learned
+
+
+While building this project, I strengthened my understanding of responsive web development and CSS layouts.
+
+- Learned how to build responsive layouts using Flexbox.
+- Improved my understanding of media queries for tablet and mobile devices.
+- Learned how proper spacing and typography improve the overall user experience.
 
 To see how you can add code snippets, see below:
 
@@ -86,27 +97,26 @@ h3.fs-1 {
     text-align: center;
 }
 
-.fw-400 {
+.fw-600 {
     font-weight: 600;
 }
 ```
 
 
-### Continued Development
+## Continued Development
 
 
 This project is actively being improved. Future updates may include:
 
-- ✨ New features and functionality
-- ⚡ Performance optimizations
-- 📱 Better responsive design
+- Improve accessibility with better keyboard navigation and visible focus states.
+- Refactor CSS into reusable utility classes.
+- Add subtle animations for a better user experience.
+- Optimize images to improve loading performance.
 
 
 # Author
 
 
 - Website - [Rathul P]
+- GitHub - [@devrathul](https://github.com/devrathul)
 - Frontend Mentor - [@devrathul](https://www.frontendmentor.io/profile/devrathul)
-
-
-**Have fun building!** 🚀
